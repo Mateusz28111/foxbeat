@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rolling Feast: Rette Omas Gasthaus</title>
+<meta name="description" content="Verschmilz Zutaten, knacke 108 Rätselrezepte und bau Omas Gasthaus wieder auf. Kostenlos fürs iPhone, ab Januar 2027 im App Store.">
+<link rel="canonical" href="https://www.mjmgames.de/rolling-feast/">
+<link rel="alternate" hreflang="de" href="https://www.mjmgames.de/rolling-feast/"><link rel="alternate" hreflang="en" href="https://www.mjmgames.de/rolling-feast/en.html">
+<link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
+<meta property="og:type" content="website"><meta property="og:url" content="https://www.mjmgames.de/rolling-feast/"><meta property="og:title" content="Rolling Feast: Rette Omas Gasthaus"><meta property="og:description" content="Verschmilz Zutaten, knacke 108 Rätselrezepte und bau Omas Gasthaus wieder auf. Kostenlos fürs iPhone, ab Januar 2027 im App Store."><meta property="og:image" content="https://www.mjmgames.de/rolling-feast/teilen.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<style>
+@font-face{font-family:Rund;src:url(schrift.woff) format("woff");font-display:swap}
+:root{--teig:#fff4e2;--text:#4a2118;--leise:#7a5347;--rot:#b3261e;--karte:#ffe3b8;--nacht:#3b1c4f}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--teig);color:var(--text);font-synthesis:none;font:18px/1.55 Rund,"Avenir Next","Segoe UI",system-ui,sans-serif}
+img{display:block;max-width:100%;height:auto}a{color:var(--rot);text-underline-offset:3px}:focus-visible{outline:3px solid #2456c9;outline-offset:3px;border-radius:8px}
+.szene{position:relative;background:#7ec3ee}.szene picture img{width:100%;height:min(43svh,620px);object-fit:cover;object-position:50% 30%}
+.logo{position:absolute;left:50%;bottom:-44px;transform:translateX(-50%);width:min(46vw,270px);filter:drop-shadow(0 6px 10px #3d102070)}
+.markise{height:14px;background:repeating-linear-gradient(90deg,#e8433a 0 28px,#fff6e6 28px 56px)}
+.start{text-align:center;max-width:640px;margin:auto;padding:62px 18px 44px}
+h1,h2{font-weight:400}h1{font-size:clamp(33px,8.6vw,52px);line-height:1.08;margin:0 0 12px;text-wrap:balance}h2{font-size:clamp(27px,6vw,36px);line-height:1.15;margin:0 0 10px;text-wrap:balance}p{margin:0 0 14px;text-wrap:pretty}
+.knopf{display:inline-block;margin:10px 0 14px;padding:16px clamp(18px,6vw,28px);border-radius:20px;font-size:clamp(16px,5vw,20px);line-height:1.25;text-decoration:none;color:#fff;background:#2c7a1f;box-shadow:0 5px 0 #1b5212}
+a.knopf:hover{background:#256a19}a.knopf:active{transform:translateY(3px);box-shadow:0 2px 0 #1b5212}.bald{background:var(--nacht);box-shadow:0 5px 0 #22102e}
+.klein{font-size:15px;color:var(--leise)}.klein b{font-weight:inherit;white-space:nowrap}
+.raetsel{background:var(--nacht);color:#fff6e6;padding:48px 18px 52px;text-align:center}.raetsel>div{max-width:640px;margin:auto}
+.formel{--g:clamp(60px,21vw,92px);display:flex;align-items:center;justify-content:center;gap:clamp(4px,1.6vw,10px);margin:22px 0;font-size:36px}.formel figure{margin:0;width:var(--g);flex:none}.formel>span,.frage{margin-bottom:27px}.formel figcaption{font-size:15px;margin-top:4px}.formel img{width:var(--g);height:var(--g);object-fit:contain;margin:auto}
+.frage{flex:none;width:var(--g);height:var(--g);border-radius:50%;background:#ffc93a;color:var(--nacht);display:grid;place-items:center;font-size:52px;line-height:1}.formel .frage img{width:calc(var(--g) - 8px);height:calc(var(--g) - 8px)}
+.wahl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.wahl button{font:inherit;font-size:14px;hyphens:auto;line-height:1.2;color:var(--text);background:var(--teig);border:0;border-radius:18px;padding:12px 2px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:6px}
+.wahl button:hover{background:#ffe3b8}.wahl img{width:74px;height:74px;object-fit:contain}.wahl .falsch{opacity:.45}.wahl .richtig{background:#ffd766}
+.antwort{min-height:3.1em;margin:18px 0 0}
+.bilder{padding:48px 0 40px}.bilder h2{text-align:center;padding:0 18px}
+.reihe{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:12px 18px 20px;list-style:none;margin:0}.reihe li{flex:0 0 min(62vw,250px);scroll-snap-align:center}.reihe img{border-radius:22px;width:100%}
+@media(min-width:1120px){.reihe{justify-content:center}}
+@media(min-width:760px){.logo{bottom:-54px}.start{padding-top:70px}.wahl button{font-size:16px}.szene picture img{height:min(52vh,640px);object-position:50% 34%}}
+footer{background:var(--karte);padding:26px 18px 34px;text-align:center;font-size:16px}footer nav{display:flex;flex-wrap:wrap;gap:2px 14px;justify-content:center;margin-bottom:8px}footer a{padding:10px 4px;min-height:44px;display:inline-flex;align-items:center}footer p{margin:0;color:var(--leise)}
+@media(max-height:640px) and (orientation:portrait){.szene picture img{height:34svh;object-position:50% 38%}.logo{width:min(40vw,200px);bottom:-36px}.start{padding-top:48px}}
+@media(max-height:500px) and (orientation:landscape){.szene picture img{height:78svh;object-position:50% 42%}.logo{width:150px;left:auto;right:max(20px,4vw);bottom:-26px;transform:none}.start{padding-top:34px}}
+@media(prefers-reduced-motion:no-preference){.da{animation:da .4s ease-out}@keyframes da{from{transform:scale(.3) rotate(-20deg)}70%{transform:scale(1.15)}}}
+</style>
+</head>
+<body>
+<header class="szene"><picture><source media="(max-width:759px)" srcset="titel_handy.webp"><img src="titel.webp" width="2000" height="1125" alt="" fetchpriority="high"></picture><div class="markise"></div><img class="logo" src="logo.webp" width="760" height="479" alt="Rolling Feast"></header>
+<main>
+<section class="start">
+<h1>Rette Omas Gasthaus!</h1>
+<p>Ein Satz in der Zeitung, und zu Oma Lotte kam niemand mehr. Hol mit Rocco ihre verlorenen Rezepte zurück.</p>
+<!-- Spätestens am 14. Januar 2027, 9 Uhr, wird daraus von selbst der Knopf zum App Store (siehe unten). Ist das Spiel früher online, START vorziehen -->
+<span class="knopf bald" id="knopf">Ab Januar im App Store</span>
+<p class="klein">Kostenlos für iPhone, mit <b>In-App-Käufen</b>. Werbevideos laufen nur, wenn du selbst darauf tippst.</p>
+</section>
+<section class="raetsel"><div>
+<h2>Was kommt raus?</h2>
+<p>Omas Merkspruch: „Rund und aus Italien: Teig kneten, etwas Rotes drauf.“</p>
+<div class="formel"><figure><img src="teig.webp" width="92" height="92" alt=""><figcaption>Teig</figcaption></figure><span aria-label="und">+</span><figure><img src="tomate.webp" width="92" height="92" alt=""><figcaption>Tomate</figcaption></figure><span aria-label="ergibt">=</span><div class="frage" id="frage">?</div></div>
+<div class="wahl" id="wahl"><button type="button" data-d="sandwich"><img src="sandwich.webp" width="74" height="74" alt="">Garten&shy;sandwich</button><button type="button" data-d="pizza"><img src="pizza.webp" width="74" height="74" alt="">Pizza Margherita</button><button type="button" data-d="tacos"><img src="tacos.webp" width="74" height="74" alt="">Tacos</button></div>
+<p class="antwort" id="antwort" role="status"></p>
+</div></section>
+<section class="bilder">
+<h2>So sieht das Spiel aus</h2>
+<ul class="reihe" tabindex="0" aria-label="So sieht das Spiel aus"><li><img src="bild3_de.webp" width="660" height="1434" loading="lazy" alt="Spielbrett voller Zutaten: Zwei gleiche ergeben die nächste"></li><li><img src="bild4_de.webp" width="660" height="1434" loading="lazy" alt="Die Gaststube als Ruine und fertig eingerichtet"></li><li><img src="bild5_de.webp" width="660" height="1434" loading="lazy" alt="Omas Rezeptbuch mit gelösten und geheimen Gerichten"></li><li><img src="bild6_de.webp" width="660" height="1434" loading="lazy" alt="Der Foodtruck auf Festplatz, Strand, Nachtmarkt und Alm"></li></ul>
+</section>
+</main>
+<footer><nav><a href="hilfe.html">Hilfe und Kontakt</a><a href="datenschutz.html">Datenschutz</a><a href="hilfe.html#impressum">Impressum</a><a href="en.html" lang="en">English</a></nav><p>Ein Spiel von MJM Games</p></footer>
+<script>
+const START=Date.parse('2027-01-14T09:00:00+01:00'),knopf=document.getElementById('knopf');
+if(Date.now()>=START){const a=document.createElement('a');a.className='knopf';a.href='https://apps.apple.com/app/id6852403780';a.textContent="Kostenlos im App Store laden";knopf.replaceWith(a)}
+const antwort=document.getElementById('antwort'),frage=document.getElementById('frage');
+document.getElementById('wahl').addEventListener('click',e=>{const k=e.target.closest('button');if(!k)return;
+if(k.dataset.d==='pizza'){k.className='richtig';frage.innerHTML='<img class="da" src="pizza.webp" alt="">';antwort.textContent="Richtig, Pizza Margherita! Im Spiel warten noch 107 weitere Rezepte.";document.querySelectorAll('#wahl button').forEach(b=>b.disabled=true)}
+else{k.className='falsch';antwort.textContent="Das war es nicht. Lies noch einmal Omas Spruch."}});
+</script>
+</body>
+</html>
